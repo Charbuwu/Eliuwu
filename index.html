@@ -45,7 +45,7 @@ function sonar(){if($('mute').dataset.off!=='1')musica.play().catch(()=>{})}
 function contar(){$('barra').value=n;$('cuenta').textContent=n+' de 100'}
 function papel(){
   const p=$('papel');p.innerHTML='';p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop');
-  if(!n){p.textContent='Haz clic para abrir tu primera razón';return}
+  if(!n){p.textContent='Te amo, nunca lo dudes';return}
   const x=document.createElement('div');
   x.textContent=RAZONES[n-1]||'(Aquí va tu razón '+n+')';p.append(x);
 }
